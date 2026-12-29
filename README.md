@@ -1,0 +1,1 @@
+# -code-to-check-whether-a-number-is-prime-or-not-and-then-find-the-factorial-of-it
